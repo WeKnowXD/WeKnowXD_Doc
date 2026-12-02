@@ -4,12 +4,18 @@
 
 We started by setting up a public monitor on http://20.0.27.53:8080/
 As our core business is displaying search results to users, we started by tracking if we are even returning results to customers. 
-For a start we 4 cases for our search results.
+For a start we defined 4 results we would like to keep track off.
 
 0 results shown
-1-5 results shown
-6-10 results shown
-10 + results shown
+1-5 results shown 
+6-10 results shown 
+10+ results shown  
+
+0 results are worst case scenario, we want our users to have a good experience, and if they don't find anything at all when they are using our search engine, they won't have a good experience.
+
+Anything 1-10 is acceptable, it can be what the user is looking for is more specific and we might lack data about the topic.
+
+One could be fooled and therefore based on the previous cases think that 10+ results are good, but now we are entering a place where the user may be seeing too much information, and it may not even be relevant to them in the first place.
 
 ## Analysis based on the monitor
 
@@ -48,6 +54,8 @@ The immediate impact of the change after were clear
 The 24 hour section hasn't dropped a lot yet, but that's to be expected as this has only been a few hours after the solution was implemented.
 But even then we sometimes see spikes to 40% results per search being 0 sometimes. Even if we have data regarding the topic!
 This has to do with how the current FTS5 system is implemented, it is a lot stricter causing cases where even if we have data that might be relevant, it doesn't get displayed.
+
+Tho as mentioned earlier, we are now suddenly seeing more cases with 10+ results, this may be due to keywords that a lot of pages share in common, so it is worth to further investigate that too later.
 
 ### Example with Nim
 
