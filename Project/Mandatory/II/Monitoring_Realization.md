@@ -6,10 +6,10 @@ We started by setting up a public monitor on http://20.0.27.53:8080/
 As our core business is displaying search results to users, we started by tracking if we are even returning results to customers. 
 For a start we defined 4 results we would like to keep track off.
 
-0 results shown
-1-5 results shown 
-6-10 results shown 
-10+ results shown  
+* 0 results shown
+* 1-5 results shown 
+* 6-10 results shown 
+* 10+ results shown  
 
 0 results are worst case scenario, we want our users to have a good experience, and if they don't find anything at all when they are using our search engine, they won't have a good experience.
 
