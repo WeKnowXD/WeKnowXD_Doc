@@ -1,6 +1,6 @@
 # Service Level Agreement – WeKnowXD
 
-**Service:** WeKnowXD search engine – https://weknowxd.wtf  
+**Service:** WeKnowXD search engine https://weknowxd.wtf  
 **Provider:** The WeKnowXD group  
 **Effective from:** December 2026  
 **Review:** This SLA is reviewed at the end of each semester or after any major incident.  
